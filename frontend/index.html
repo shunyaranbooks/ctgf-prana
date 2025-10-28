@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CTGF — Demo Client</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>CTGF · Structural Gradient Forecast</h1>
+    <p class="subtitle">Non-occult, auditable decision support</p>
+
+    <section class="card">
+      <h2>1) Ingest weekly entry</h2>
+      <textarea id="jsonInput" rows="12" class="mono">{ 
+  "feel": ["open","restless"],
+  "energy": 6,
+  "sleep_h": 6.5,
+  "admire": ["X runs quiet labs", "Y writes clear methods"],
+  "jealous": ["Z gets invited often"],
+  "ignore": ["admin politics"],
+  "fascinations": ["option entropy", "playable pedagogy", "ethics api"],
+  "disappointments": ["slow reviews", "meeting sprawl", "stalled pilot"],
+  "values": ["learning","service","integrity"],
+  "micro_acts": ["90m_deep_work","small_boundary","helped_student"],
+  "context": {"place":"campus","social":"medium","pressure":["time","reputation"]}
+}</textarea>
+      <button id="btnIngest">POST /ctgf/ingest</button>
+      <div id="ingestResult" class="log"></div>
+    </section>
+
+    <section class="card">
+      <h2>2) Predict</h2>
+      <button id="btnPredict">POST /ctgf/predict</button>
+      <pre id="predictResult" class="mono"></pre>
+    </section>
+
+    <section class="card">
+      <h2>3) Update Early Signal</h2>
+      <textarea id="jsonUpdate" rows="5" class="mono">{ "early_signal": "attractor_shift", "observed": 1, "notes": "two educators requested toolkit" }</textarea>
+      <button id="btnUpdate">POST /ctgf/update</button>
+      <div id="updateResult" class="log"></div>
+    </section>
+
+    <p class="footer">Start backend with: <code>uvicorn app.main:app --reload --port 8000</code></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

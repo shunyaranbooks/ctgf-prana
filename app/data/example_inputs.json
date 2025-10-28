@@ -1,0 +1,46 @@
+{
+  "feel": [
+    "open",
+    "restless"
+  ],
+  "energy": 6,
+  "sleep_h": 6.5,
+  "admire": [
+    "X runs quiet labs",
+    "Y writes clear methods"
+  ],
+  "jealous": [
+    "Z gets invited often"
+  ],
+  "ignore": [
+    "admin politics"
+  ],
+  "fascinations": [
+    "option entropy",
+    "playable pedagogy",
+    "ethics api"
+  ],
+  "disappointments": [
+    "slow reviews",
+    "meeting sprawl",
+    "stalled pilot"
+  ],
+  "values": [
+    "learning",
+    "service",
+    "integrity"
+  ],
+  "micro_acts": [
+    "90m_deep_work",
+    "small_boundary",
+    "helped_student"
+  ],
+  "context": {
+    "place": "campus",
+    "social": "medium",
+    "pressure": [
+      "time",
+      "reputation"
+    ]
+  }
+}
